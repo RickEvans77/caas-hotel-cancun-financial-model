@@ -47,7 +47,7 @@ pip install -r requirements.txt
 
 Open the folder in VS Code, open `notebooks/monte_carlo.ipynb`, choose the `.venv` kernel and click **Run All** (it takes about 10 seconds). Open the Excel file in **Microsoft Excel**: the Sensitivity and Scenarios sheets use What-If Data Tables, which Excel calculates on open.
 
-## Excel model structure
+## Excel model structure 
 
 | Sheet | What it does |
 |---|---|
